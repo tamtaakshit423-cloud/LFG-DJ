@@ -1,7 +1,7 @@
 import { invoke } from "@tauri-apps/api/core";
 import { open as shellOpen } from "@tauri-apps/plugin-shell";
 
-export const SPOTIFY_CLIENT_ID: string = "2f54bb4bc4ac4eef9e3d4cf4aa48a162";
+export const SPOTIFY_CLIENT_ID: string = "4223e5f25d7f4a5ba6d830f0336d7fce";
 
 export const REDIRECT_URI = "http://127.0.0.1:8888/callback";
 
